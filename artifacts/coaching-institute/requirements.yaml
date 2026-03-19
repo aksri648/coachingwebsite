@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For premium page transitions, scroll reveals, and micro-interactions"
+  "embla-carousel-react": "For smooth, accessible testimonial and results carousels"
+  "embla-carousel-autoplay": "For auto-scrolling carousels"
+  "react-hook-form": "For robust contact and enrollment forms"
+  "@hookform/resolvers": "For zod validation integration"
+  "zod": "For strict schema validation on forms"
+
+images:
+  - path: "artifacts/coaching-institute/public/images/hero-bg.png"
+    description: "Abstract deep midnight blue and vibrant orange energetic light trails, coaching institute academic theme, glowing particles, 4k resolution, dynamic composition"
+    aspect_ratio: "16:9"
+  - path: "artifacts/coaching-institute/public/images/campus.png"
+    description: "Modern architectural coaching institute campus building exterior, glass facade, bright daylight, clear sky, highly professional and inspiring"
+    aspect_ratio: "16:9"
+
+notes:
+  - The app uses a mock data layer to simulate API responses since no backend is provided.
+  - Form submissions are simulated with a toast notification and mock delay.
+  - Wouter is used for routing.
