@@ -94,3 +94,27 @@ Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHea
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.
+
+### `artifacts/coaching-institute` (`@workspace/coaching-institute`)
+
+React + Vite static website for BrightPath Academy coaching institute. No backend required — all data is mocked in `src/hooks/use-coaching-data.ts`.
+
+- Pages: Home, Courses, Results, Faculty, About, Contact
+- Stack: React, Vite, Tailwind CSS, Shadcn UI, Framer Motion, Wouter (routing)
+- Dev: `pnpm --filter @workspace/coaching-institute run dev`
+- Build (Replit): `pnpm --filter @workspace/coaching-institute run build`
+- Build (GitHub Pages): `pnpm --filter @workspace/coaching-institute run build:github`
+  - Uses `vite.github.config.ts` (no Replit-specific env vars required)
+  - Reads `VITE_BASE_PATH` env var for the base URL (set by GitHub Actions to `/<repo-name>/`)
+  - Output goes to `artifacts/coaching-institute/dist/`
+
+## GitHub Pages Deployment
+
+The workflow at `.github/workflows/deploy.yml` auto-deploys the coaching institute site to GitHub Pages on every push to `main`.
+
+**One-time setup on GitHub:**
+1. Push this repo to GitHub
+2. Go to repo Settings → Pages → Source: select **GitHub Actions**
+3. Push any commit to `main` — the action builds and deploys automatically
+
+**Live URL after deploy:** `https://<username>.github.io/<repo-name>/`
